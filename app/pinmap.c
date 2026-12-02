@@ -1,0 +1,80 @@
+#include "pinmap.h"
+
+/* REV B pin map (2026-12-01). INn -> OUTn -> ribbon n. */
+const channel_t g_channels[PE_NUM_CHANNELS] = {
+    /* board, input, port, bit */
+    /* ---- board A (top) ---- */
+    { 0,  1, PORT_B,  5 },   /* ch  0: A IN1  = PB5 */
+    { 0,  2, PORT_F,  5 },   /* ch  1: A IN2  = PF5 */
+    { 0,  3, PORT_B,  4 },   /* ch  2: A IN3  = PB4 */
+    { 0,  4, PORT_F,  4 },   /* ch  3: A IN4  = PF4 */
+    { 0,  5, PORT_B, 15 },   /* ch  4: A IN5  = PB15 */
+    { 0,  6, PORT_E,  8 },   /* ch  5: A IN6  = PE8 */
+    { 0,  7, PORT_D, 13 },   /* ch  6: A IN7  = PD13 */
+    { 0,  8, PORT_F, 10 },   /* ch  7: A IN8  = PF10 */
+    { 0,  9, PORT_D, 12 },   /* ch  8: A IN9  = PD12 */
+    { 0, 10, PORT_E,  7 },   /* ch  9: A IN10 = PE7 */
+    { 0, 11, PORT_D, 11 },   /* ch 10: A IN11 = PD11 */
+    { 0, 12, PORT_D, 14 },   /* ch 11: A IN12 = PD14 */
+    { 0, 13, PORT_E, 10 },   /* ch 12: A IN13 = PE10 */
+    { 0, 14, PORT_D, 15 },   /* ch 13: A IN14 = PD15 */
+    { 0, 15, PORT_E, 12 },   /* ch 14: A IN15 = PE12 */
+    { 0, 16, PORT_F, 14 },   /* ch 15: A IN16 = PF14 */
+    { 0, 17, PORT_E, 14 },   /* ch 16: A IN17 = PE14 */
+    { 0, 18, PORT_E,  9 },   /* ch 17: A IN18 = PE9 */
+    { 0, 19, PORT_E, 15 },   /* ch 18: A IN19 = PE15 */
+    { 0, 20, PORT_B,  1 },   /* ch 19: A IN20 = PB1 */
+    { 0, 21, PORT_E, 13 },   /* ch 20: A IN21 = PE13 */
+    { 0, 22, PORT_E, 11 },   /* ch 21: A IN22 = PE11 */
+    { 0, 23, PORT_F, 13 },   /* ch 22: A IN23 = PF13 */
+    { 0, 24, PORT_F,  3 },   /* ch 23: A IN24 = PF3 */
+    { 0, 25, PORT_F, 12 },   /* ch 24: A IN25 = PF12 */
+    { 0, 26, PORT_F, 15 },   /* ch 25: A IN26 = PF15 */
+    { 0, 27, PORT_G, 14 },   /* ch 26: A IN27 = PG14 */
+    { 0, 28, PORT_F, 11 },   /* ch 27: A IN28 = PF11 */
+    { 0, 29, PORT_B, 10 },   /* ch 28: A IN29 = PB10 */
+    { 0, 30, PORT_E,  0 },   /* ch 29: A IN30 = PE0 */
+    { 0, 31, PORT_D, 10 },   /* ch 30: A IN31 = PD10 */
+    { 0, 32, PORT_G,  8 },   /* ch 31: A IN32 = PG8 */
+    { 0, 33, PORT_B,  2 },   /* ch 32: A IN33 = PB2 */
+    { 0, 34, PORT_G,  5 },   /* ch 33: A IN34 = PG5 */
+    { 0, 35, PORT_G,  4 },   /* ch 34: A IN35 = PG4 */
+    { 0, 36, PORT_B, 11 },   /* ch 35: A IN36 = PB11 */
+    /* ---- board B (bottom) ---- */
+    { 1,  1, PORT_F,  7 },   /* ch 36: B IN1  = PF7 */
+    { 1,  2, PORT_F,  6 },   /* ch 37: B IN2  = PF6 */
+    { 1,  3, PORT_D,  2 },   /* ch 38: B IN3  = PD2 */
+    { 1,  4, PORT_C, 11 },   /* ch 39: B IN4  = PC11 */
+    { 1,  5, PORT_C,  2 },   /* ch 40: B IN5  = PC2 */
+    { 1,  6, PORT_C, 12 },   /* ch 41: B IN6  = PC12 */
+    { 1,  7, PORT_C,  3 },   /* ch 42: B IN7  = PC3 */
+    { 1,  8, PORT_C,  0 },   /* ch 43: B IN8  = PC0 */
+    { 1,  9, PORT_D,  4 },   /* ch 44: B IN9  = PD4 */
+    { 1, 10, PORT_D,  3 },   /* ch 45: B IN10 = PD3 */
+    { 1, 11, PORT_D,  5 },   /* ch 46: B IN11 = PD5 */
+    { 1, 12, PORT_G,  2 },   /* ch 47: B IN12 = PG2 */
+    { 1, 13, PORT_D,  6 },   /* ch 48: B IN13 = PD6 */
+    { 1, 14, PORT_G,  3 },   /* ch 49: B IN14 = PG3 */
+    { 1, 15, PORT_D,  7 },   /* ch 50: B IN15 = PD7 */
+    { 1, 16, PORT_E,  2 },   /* ch 51: B IN16 = PE2 */
+    { 1, 17, PORT_E,  3 },   /* ch 52: B IN17 = PE3 */
+    { 1, 18, PORT_E,  4 },   /* ch 53: B IN18 = PE4 */
+    { 1, 19, PORT_C, 10 },   /* ch 54: B IN19 = PC10 */
+    { 1, 20, PORT_E,  5 },   /* ch 55: B IN20 = PE5 */
+    { 1, 21, PORT_F,  1 },   /* ch 56: B IN21 = PF1 */
+    { 1, 22, PORT_F,  2 },   /* ch 57: B IN22 = PF2 */
+    { 1, 23, PORT_F,  0 },   /* ch 58: B IN23 = PF0 */
+    { 1, 24, PORT_F,  8 },   /* ch 59: B IN24 = PF8 */
+    { 1, 25, PORT_D,  1 },   /* ch 60: B IN25 = PD1 */
+    { 1, 26, PORT_F,  9 },   /* ch 61: B IN26 = PF9 */
+    { 1, 27, PORT_D,  0 },   /* ch 62: B IN27 = PD0 */
+    { 1, 28, PORT_G,  1 },   /* ch 63: B IN28 = PG1 */
+    { 1, 29, PORT_G,  0 },   /* ch 64: B IN29 = PG0 */
+    { 1, 30, PORT_C,  9 },   /* ch 65: B IN30 = PC9 */
+    { 1, 31, PORT_E,  1 },   /* ch 66: B IN31 = PE1 */
+    { 1, 32, PORT_E,  6 },   /* ch 67: B IN32 = PE6 */
+    { 1, 33, PORT_G,  9 },   /* ch 68: B IN33 = PG9 */
+    { 1, 34, PORT_G, 15 },   /* ch 69: B IN34 = PG15 */
+    { 1, 35, PORT_G, 12 },   /* ch 70: B IN35 = PG12 */
+    { 1, 36, PORT_G, 10 },   /* ch 71: B IN36 = PG10 */
+};
