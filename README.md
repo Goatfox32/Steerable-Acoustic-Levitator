@@ -113,7 +113,7 @@ Full schematic: **[docs/LevitatorSystemRevA.pdf](docs/LevitatorSystemRevA.pdf)**
 
 - **Signal path:** Nucleo GPIO → driver board input INn → L293D → OUTn → ribbon conductor n → transducer seat OUTn.
 - **Enables:** all L293D enables on a board are tied to one line with a pull-down. A_EN = **PB8**, B_EN = **PB9**. Low = drivers silent.
-  - The PCB has 10 kΩ (R1). That is too weak: the 18 enable inputs each source up to ~10 µA when low, which lifts the line to ~1.7 V, between the L293D's low (< 1.5 V) and high (> 2.3 V) thresholds, so the drivers half-turn-on whenever the Nucleo is off or in reset. **A 2.2 kΩ resistor is fitted in parallel with R1 (≈ 1.8 kΩ total)** on both boards.
+  - The PCB has 10 kΩ (R1). That is too weak: the 18 enable inputs each source up to ~10 µA when low, which lifts the line to ~1.7 V, between the L293D's low (< 1.5 V) and high (> 2.3 V) thresholds, so the drivers half-turn-on whenever the Nucleo is off or in reset. **A 1 kΩ resistor is fitted in parallel with R1 (≈ 1.8 kΩ total)** on both boards.
 - **Power:** VCC1 = 5 V from the LM2596, which runs off VS. VCC2 = VS from the bench supply. Start low with a current limit.
   - Expected current: ~150 mA with both boards idle (EN low), ~1 A at 15 V with both bowls running. Most of that is the transducers themselves, so it rises with VS.
   - Maximum VS is set by the 470 µF bulk capacitor's rating (stay ~20 % under it). 15 V is the normal operating point.
