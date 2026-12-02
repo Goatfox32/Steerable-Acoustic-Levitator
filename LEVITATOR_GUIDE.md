@@ -46,7 +46,7 @@ Commands are not case-sensitive. Each command gets a reply: `OK`, a value, or `E
 
 **Coordinates:** origin at the centre between the bowls. +z = up (toward the top bowl, board A), +y = front (alignment notch side).
 
-**Workspace limits:** |x| ≤ 4 mm, |y| ≤ 4 mm, |z| ≤ 8 mm (`LIMIT_XY_MM` / `LIMIT_Z_MM` in `app/motion.h`). Targets outside this box are rejected.
+**Workspace limits:** |x| ≤ 8 mm, |y| ≤ 8 mm, |z| ≤ 16 mm (`LIMIT_XY_MM` / `LIMIT_Z_MM` in `app/motion.h`). Targets outside this box are rejected.
 
 ## 4. States
 

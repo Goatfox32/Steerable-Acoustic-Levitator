@@ -5,8 +5,8 @@
 #include <stdint.h>
 #include "trap.h"
 
-#define LIMIT_XY_MM        4.0f
-#define LIMIT_Z_MM         8.0f
+#define LIMIT_XY_MM        8.0f
+#define LIMIT_Z_MM         16.0f
 #define MOTION_SPEED_MAX   50.0f        /* mm/s, highest value SPEED accepts */
 
 bool     motion_set_speed(float mmps); /* false = outside 1..MOTION_SPEED_MAX */
