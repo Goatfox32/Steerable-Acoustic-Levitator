@@ -8,7 +8,7 @@ BCIT ELEX 7820 Real-Time Embedded Systems, final project. Jacob Edwards & Braden
 
 ---
 
-**Final report:** [docs/Levitator_Final_Report.pdf](docs/Levitator_Final_Report.pdf) · **Slides:** [docs/Levitator_Presentation.pdf](docs/Levitator_Presentation.pdf)
+**Final report:** [docs/Levitator_Final_Report.pdf](docs/Levitator_Final_Report.pdf) · **Slides:** [docs/Levitator_Presentation.pdf](docs/Levitator_Presentation.pdf) · **Proposal:** [docs/Levitator_Proposal.pdf](docs/Levitator_Proposal.pdf)
 
 ## Contents
 
