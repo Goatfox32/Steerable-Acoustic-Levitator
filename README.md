@@ -8,6 +8,8 @@ BCIT ELEX 7820 Real-Time Embedded Systems, final project. Jacob Edwards & Braden
 
 ---
 
+**Final report:** [docs/Levitator_Final_Report.pdf](docs/Levitator_Final_Report.pdf)
+
 ## Contents
 
 1. [How it works](#how-it-works)
@@ -365,7 +367,7 @@ Drivers/    STM32 HAL and CMSIS
 Middlewares/FreeRTOS
 host/       PC test programs (trap check, field simulation)
 hardware/   KiCad (driver PCB, system schematic), mechanical CAD, pin map, BOM, transducer test log
-docs/       schematic PDF, wiring sheet, drawings
+docs/       final report (Levitator_Final_Report.pdf), schematic PDF, wiring sheet, drawings, photos
 ELEX7820_Levitator.ioc   CubeMX configuration
 ```
 
