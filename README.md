@@ -71,11 +71,26 @@ These are ideal-model figures (point sources, no phase errors). Real performance
 | L293D quad half-H driver | 18 | 9 per driver board, 4 channels each |
 | Driver PCB (4-layer, JLCPCB) | 2 | Board A (top bowl), board B (bottom bowl). KiCad files in [`hardware/`](hardware/) |
 | LM2596 buck module | 1 | 5 V logic supply |
-| Bench power supply | 1 | VS for the drivers, current limited (about 1 A at 15 V with both bowls running) |
+| Bench power supply | 1 | VS for the drivers, current limited (about 0.63 A at 20 V with both bowls running) |
 | 3D-printed bowls | 2 | Same frame, top one flipped |
 | 3D-printed spacers | 3 + 3 | Upper (between bowls) and lower (legs) |
 | M5 rod or bolts | 3 | Through the spacers and flanges |
 | TI BOOSTXL-EDUMKII | 1 | Optional: joystick control |
+
+### Photos
+
+| | |
+|---|---|
+| ![The levitator](docs/images/photos/levitator.jpg) | ![Bowls close up](docs/images/photos/bowls_closeup.jpg) |
+| The levitator: two bowls of 36 transducers on M5 rods | Bowls close up |
+| ![Driver board](docs/images/photos/driver_board.jpg) | ![Driver boards in their trays](docs/images/photos/driver_stack.jpg) |
+| Driver board: 9 × L293D, ribbon to the bowl on the right | Both driver boards in their stacking trays |
+
+![Whole system on the bench](docs/images/photos/system_overview.jpg)
+*The whole system: levitator, driver boards, Nucleo, joystick, LM2596 and bench supply.*
+
+![Controller side](docs/images/photos/control_bench.jpg)
+*Nucleo and joystick BoosterPack wired to the driver boards.*
 
 ### Bowls and frame
 Each bowl holds 36 transducers on a 60 mm radius sphere, all aimed at the shared centre, in three rings:
@@ -113,9 +128,9 @@ Full schematic: **[docs/LevitatorSystemRevA.pdf](docs/LevitatorSystemRevA.pdf)**
 
 - **Signal path:** Nucleo GPIO → driver board input INn → L293D → OUTn → ribbon conductor n → transducer seat OUTn.
 - **Enables:** all L293D enables on a board are tied to one line with a pull-down. A_EN = **PB8**, B_EN = **PB9**. Low = drivers silent.
-  - The PCB has 10 kΩ (R1). That is too weak: the 18 enable inputs each source up to ~10 µA when low, which lifts the line to ~1.7 V, between the L293D's low (< 1.5 V) and high (> 2.3 V) thresholds, so the drivers half-turn-on whenever the Nucleo is off or in reset. **A 1 kΩ resistor is fitted in parallel with R1 (≈ 1.8 kΩ total)** on both boards.
+  - The PCB has 10 kΩ (R1). That is too weak: the 18 enable inputs each source up to ~10 µA when low, which lifts the line to ~1.7 V, between the L293D's low (< 1.5 V) and high (> 2.3 V) thresholds, so the drivers half-turn-on whenever the Nucleo is off or in reset. **A 1 kΩ resistor is fitted in parallel with R1 (≈ 0.9 kΩ total)** on both boards.
 - **Power:** VCC1 = 5 V from the LM2596, which runs off VS. VCC2 = VS from the bench supply. Start low with a current limit.
-  - Expected current: ~150 mA with both boards idle (EN low), ~1 A at 15 V with both bowls running. Most of that is the transducers themselves, so it rises with VS.
+  - Expected current: at 20 V, ~0.13 A with both boards idle (EN low) and ~0.63 A with both bowls running, the same whether the trap is still or moving; it rises with VS. A noticeably higher current, or one L293D running hot, points to a shorted transducer on that chip's outputs.
   - Maximum VS is set by the 470 µF bulk capacitor's rating (stay ~20 % under it). 15 V is the normal operating point.
 - **Ground:** tie each driver board's J1-19 and J2-19 to Nucleo GND (board A: CN12-63 / CN12-54, board B: CN11-60 / CN11-49). The bench supply output should float (not linked to earth); the Nucleo is earthed through USB.
 - **Wiring sheet:** [docs/Nucleo_Morpho_Wiring_revB.pdf](docs/Nucleo_Morpho_Wiring_revB.pdf) shows every Nucleo morpho pin and what it connects to.
