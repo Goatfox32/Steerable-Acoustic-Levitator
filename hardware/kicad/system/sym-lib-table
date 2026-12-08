@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Levitator_Lib")(type "KiCad")(uri "${KIPRJMOD}/Levitator_Lib.kicad_sym")(options "")(descr "Custom symbols for the levitator system schematic"))
+)

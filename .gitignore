@@ -16,3 +16,18 @@ host/*.exe
 
 # Eclipse workspace state
 .settings/
+
+# KiCad
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.lck
+\#auto_saved_files\#
+_autosave-*
+*.bak
+*.dsn
+*.ses
+
+# macOS
+.DS_Store
