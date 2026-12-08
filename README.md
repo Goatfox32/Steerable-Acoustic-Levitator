@@ -1,24 +1,32 @@
 # Steerable Acoustic Levitator
 
-A phased array of **72 ultrasonic transducers** that traps a small foam bead (or a water droplet) in mid-air and moves it in 3D, controlled from a PC terminal or a joystick.
+A phased array of **72 ultrasonic transducers** that holds a small foam bead or a water droplet in mid-air with sound, and steers it in 3D from a PC terminal or a joystick.
 
 BCIT ELEX 7820 Real-Time Embedded Systems, final project. Jacob Edwards & Braden Vanderwoerd.
 
 ![Assembled levitator: two bowls on spacers](docs/images/assembly.png)
 
+## Demo
+
+| Steering a foam bead | Levitating water |
+|:---:|:---:|
+| <a href="https://youtube.com/shorts/CWqnRca5yMk"><img src="https://img.youtube.com/vi/CWqnRca5yMk/hqdefault.jpg" width="300" alt="Foam bead being steered in mid-air"></a> | <a href="https://youtube.com/shorts/xlxMcuJhVY0"><img src="https://img.youtube.com/vi/xlxMcuJhVY0/hqdefault.jpg" width="300" alt="Water droplet levitating between the bowls"></a> |
+| [Watch on YouTube](https://youtube.com/shorts/CWqnRca5yMk) | [Watch on YouTube](https://youtube.com/shorts/xlxMcuJhVY0) |
+
 ---
 
 ## Contents
 
-1. [How it works](#how-it-works)
-2. [Hardware](#hardware)
-3. [Firmware](#firmware)
-4. [Running the levitator](#running-the-levitator)
-5. [Commands](#commands)
-6. [Joystick control](#joystick-control)
-7. [Safety and fault handling](#safety-and-fault-handling)
-8. [Troubleshooting](#troubleshooting)
-9. [Repository layout](#repository-layout)
+1. [Demo](#demo)
+2. [How it works](#how-it-works)
+3. [Hardware](#hardware)
+4. [Firmware](#firmware)
+5. [Running the levitator](#running-the-levitator)
+6. [Commands](#commands)
+7. [Joystick control](#joystick-control)
+8. [Safety and fault handling](#safety-and-fault-handling)
+9. [Troubleshooting](#troubleshooting)
+10. [Repository layout](#repository-layout)
 
 ---
 
