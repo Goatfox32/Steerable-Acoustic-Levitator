@@ -2,7 +2,7 @@
 
 A phased array of **72 ultrasonic transducers** that holds a small foam bead or a water droplet in mid-air with sound, and steers it in 3D from a PC terminal or a joystick.
 
-Final project for BCIT ELEX 7820 Real-Time Embedded Systems, by Jacob Edwards & Braden Vanderwoerd. It was an open-ended project: we were given an STM32F767 board and no lab manual or reference design, so the concept, hardware, firmware and test setup were all our own.
+Final project for BCIT ELEX 7820 Real-Time Embedded Systems, by Jacob Edwards & Braden Vanderwoerd. It was an open-ended project: we were given an STM32F767 board and no lab manual.
 
 ![Assembled levitator: two bowls on spacers](docs/images/assembly.png)
 
